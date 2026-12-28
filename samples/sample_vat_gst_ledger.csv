@@ -1,0 +1,9 @@
+doc_id,date,quarter,direction,jurisdiction,tax_type,currency,fx_to_usd,net_orig,tax_rate_pct,category
+INV-2026-01,2026-10-04,2026-Q4,sale,DE,EU_VAT,EUR,1.08,1200.00,19.0,SaaS_Subscription
+INV-2026-02,2026-10-19,2026-Q4,sale,GB,UK_VAT,GBP,1.27,950.00,20.0,Digital_Product
+INV-2026-03,2026-11-08,2026-Q4,sale,AU,AU_GST,AUD,0.65,1500.00,10.0,Consulting
+INV-2026-04,2026-11-22,2026-Q4,sale,SG,SG_GST,SGD,0.74,800.00,9.0,Digital_Product
+INV-2026-05,2026-12-03,2026-Q4,sale,MY,MY_SST,MYR,0.225,2000.00,8.0,Digital_Product
+EXP-2026-01,2026-10-12,2026-Q4,expense,DE,EU_VAT,EUR,1.08,250.00,19.0,Cloud_Hosting
+EXP-2026-02,2026-11-15,2026-Q4,expense,GB,UK_VAT,GBP,1.27,180.00,20.0,Software_Tools
+EXP-2026-03,2026-12-01,2026-Q4,expense,SG,SG_GST,SGD,0.74,120.00,9.0,Domain_Infra
