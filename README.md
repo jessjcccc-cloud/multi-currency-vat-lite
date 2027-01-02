@@ -28,3 +28,5 @@ Free MIT pure-Python multi-currency VAT/GST totalizer.
 - **Free Interactive Calculator (Zero Backend)**: [4 Free Browser-Only Dev & Finance Calculators](https://jessjcccc-cloud.github.io/tools/)
 - **In-Depth Offline Guide**: [12 Free Offline Engineering & Finance Guides](https://jessjcccc-cloud.github.io/guides/)
 - **Full 30-Tool Catalog & 4 Free Calculators**: [Jess Dev Tools](https://jessjcccc-cloud.github.io/)
+
+> Also file quarterly fuel tax for a trucking business? The free [IFTA Fuel Tax Calculator](https://jessjcccc-cloud.github.io/ifta-fuel-tax-calculator/) computes Q4 2026 / Q1 2027 IFTA tax and cost per mile across 58 US and Canadian jurisdictions in your browser.
